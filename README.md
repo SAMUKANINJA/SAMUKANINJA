@@ -17,7 +17,8 @@ The systems below are live and can be visited. Public demo projects (front-end, 
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| [SaaS metrics dashboard](https://github.com/SAMUKANINJA/saas-metrics-dashboard) · [live demo](https://samukaninja.github.io/saas-metrics-dashboard/) | MRR, churn, net revenue retention, cohorts and a customer table | Next.js, TypeScript, Tailwind CSS, Recharts, Vitest |
+| [SaaS metrics dashboard](https://github.com/SAMUKANINJA/saas-metrics-dashboard) · [live demo](https://samukaninja.github.io/saas-metrics-dashboard/) | MRR, churn, net revenue retention, cohorts and a customer table; editable test mode saved in the browser; English, Portuguese and Spanish | Next.js, TypeScript, Tailwind CSS, Recharts, Vitest |
+| [Webhook delivery API](https://github.com/SAMUKANINJA/webhook-delivery-api) | Signed webhooks with retries, idempotency, delivery log and replay; step-by-step test guide in the README | NestJS, TypeScript, PostgreSQL, Prisma, Redis, BullMQ, Docker, Vitest |
 
 ### Live systems
 
@@ -58,7 +59,8 @@ Os sistemas listados abaixo estão no ar e podem ser vistos. Projetos públicos 
 
 ### Projetos públicos de demonstração
 
-- [Painel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([no ar](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retenção de receita, coortes e tabela de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+- [Painel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([no ar](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retenção de receita, coortes e tabela de clientes, com modo teste editável salvo no navegador e site em português, inglês e espanhol. Next.js, TypeScript, Tailwind CSS, Recharts.
+- [API de entrega de webhooks](https://github.com/SAMUKANINJA/webhook-delivery-api): webhooks assinados com novas tentativas, idempotência, histórico e reenvio; o README ensina a testar passo a passo. NestJS, TypeScript, PostgreSQL, Prisma, Redis, BullMQ, Docker.
 
 ### Sistemas no ar
 
@@ -93,7 +95,8 @@ Los sistemas listados abajo están en línea y se pueden visitar. Aquí estoy pu
 
 ### Proyectos públicos de demostración
 
-- [Panel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([demo en línea](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retención de ingresos, cohortes y tabla de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+- [Panel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([demo en línea](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retención de ingresos, cohortes y tabla de clientes, con modo de prueba editable guardado en el navegador y sitio en español, inglés y portugués. Next.js, TypeScript, Tailwind CSS, Recharts.
+- [API de entrega de webhooks](https://github.com/SAMUKANINJA/webhook-delivery-api): webhooks firmados con reintentos, idempotencia, historial y reenvío; el README explica cómo probarla paso a paso. NestJS, TypeScript, PostgreSQL, Prisma, Redis, BullMQ, Docker.
 
 ### Sistemas en línea
 
