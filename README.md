@@ -24,7 +24,7 @@ The systems below are live and can be visited. Public demo projects (front-end, 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [KDS App](https://kdsapp.com.br) | System planning with guided kickoff, boards, kanban, an MCP server and real-time collaboration | Next.js, TypeScript, Redis, Upstash QStash, PostgreSQL with RLS |
-| [ContDesk](https://orbisbi.bhhub.tec.br) | BI SaaS for accounting firms, launched in 2026 | Next.js, TypeScript |
+| [ContDesk](https://orbisbi.bhhub.tec.br) | Management system for accounting firms (SaaS), launched in 2026 | Next.js, TypeScript |
 | [PulseFlow](https://pulseflow.bhhub.com.br) | Queues and background processing | Node.js, TypeScript, BullMQ, Redis, Prisma |
 | [Admissão Fácil](https://admissaofacil.bhhub.com.br) | Employee onboarding and admission | Node.js, TypeScript, Better Auth, PostgreSQL |
 | [NE Atacadista](https://neatacadista.com.br) | Corporate website for a food distributor | Website |
@@ -53,12 +53,20 @@ Trabalho com TI desde 2021 e com desenvolvimento desde 2024. Hoje sou desenvolve
 ### Por que há poucos repositórios públicos
 
 A maior parte do que construí virou produto vendido ou roda em clientes, então o código é privado.
-Os sistemas listados acima estão no ar e podem ser vistos. Projetos públicos de demonstração
+Os sistemas listados abaixo estão no ar e podem ser vistos. Projetos públicos de demonstração
 (front-end, API e SaaS) estão sendo publicados aqui.
 
 ### Projetos públicos de demonstração
 
 - [Painel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([no ar](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retenção de receita, coortes e tabela de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+
+### Sistemas no ar
+
+- [KDS App](https://kdsapp.com.br): planejamento de sistemas com kickoff guiado, quadros, kanban, servidor MCP e colaboração em tempo real. Next.js, TypeScript, Redis, Upstash QStash, PostgreSQL com RLS.
+- [ContDesk](https://orbisbi.bhhub.tec.br): sistema de gestão para escritórios de contabilidade (SaaS), lançado em 2026. Next.js, TypeScript.
+- [PulseFlow](https://pulseflow.bhhub.com.br): filas e processamento em segundo plano. Node.js, TypeScript, BullMQ, Redis, Prisma.
+- [Admissão Fácil](https://admissaofacil.bhhub.com.br): admissão e integração de funcionários. Node.js, TypeScript, Better Auth, PostgreSQL.
+- [NE Atacadista](https://neatacadista.com.br): site institucional de uma distribuidora de alimentos.
 
 ### O que eu uso
 
@@ -81,11 +89,19 @@ Disponible para trabajo remoto por contrato en cualquier zona horaria.
 ### Por qué hay pocos repositorios públicos
 
 La mayor parte de lo que construí se convirtió en productos vendidos o funciona dentro de empresas clientes, por eso el código es privado.
-Los sistemas listados arriba están en línea y se pueden visitar. Aquí estoy publicando proyectos de demostración públicos (front-end, API y SaaS).
+Los sistemas listados abajo están en línea y se pueden visitar. Aquí estoy publicando proyectos de demostración públicos (front-end, API y SaaS).
 
 ### Proyectos públicos de demostración
 
 - [Panel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([demo en línea](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retención de ingresos, cohortes y tabla de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+
+### Sistemas en línea
+
+- [KDS App](https://kdsapp.com.br): planificación de sistemas con kickoff guiado, tableros, kanban, servidor MCP y colaboración en tiempo real. Next.js, TypeScript, Redis, Upstash QStash, PostgreSQL con RLS.
+- [ContDesk](https://orbisbi.bhhub.tec.br): sistema de gestión para estudios contables (SaaS), lanzado en 2026. Next.js, TypeScript.
+- [PulseFlow](https://pulseflow.bhhub.com.br): colas y procesamiento en segundo plano. Node.js, TypeScript, BullMQ, Redis, Prisma.
+- [Admissão Fácil](https://admissaofacil.bhhub.com.br): admisión e incorporación de empleados. Node.js, TypeScript, Better Auth, PostgreSQL.
+- [NE Atacadista](https://neatacadista.com.br): sitio corporativo de un distribuidor de alimentos.
 
 ### Herramientas que uso
 
