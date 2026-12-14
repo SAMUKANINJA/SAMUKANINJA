@@ -1,6 +1,6 @@
 # Samuel Vieira
 
-[English](#english) · [Português](#português)
+[English](#english) · [Português](#português) · [Español](#español)
 
 ## English
 
@@ -12,6 +12,12 @@ Open to remote contract work across time zones.
 
 Most of what I have built became products sold to clients or runs inside client companies, so the code is private.
 The systems below are live and can be visited. Public demo projects (front-end, API and SaaS) are being published here.
+
+### Public demo projects
+
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [SaaS metrics dashboard](https://github.com/SAMUKANINJA/saas-metrics-dashboard) · [live demo](https://samukaninja.github.io/saas-metrics-dashboard/) | MRR, churn, net revenue retention, cohorts and a customer table | Next.js, TypeScript, Tailwind CSS, Recharts, Vitest |
 
 ### Live systems
 
@@ -50,6 +56,10 @@ A maior parte do que construí virou produto vendido ou roda em clientes, então
 Os sistemas listados acima estão no ar e podem ser vistos. Projetos públicos de demonstração
 (front-end, API e SaaS) estão sendo publicados aqui.
 
+### Projetos públicos de demonstração
+
+- [Painel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([no ar](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retenção de receita, coortes e tabela de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+
 ### O que eu uso
 
 TypeScript, React, Next.js, Node.js, NestJS, Python, PostgreSQL, Prisma, Redis, BullMQ, Docker,
@@ -59,3 +69,30 @@ AWS, Google Cloud, Vercel, LLMs com tool calling e servidores MCP.
 
 - [LinkedIn](https://www.linkedin.com/in/samuel-vieira-600121214)
 - Idiomas: português (nativo), espanhol (avançado), inglês (básico, leitura e escrita)
+
+---
+
+## Español
+
+Desarrollador full stack en Belo Horizonte, Brasil, enfocado en front-end con React y Next.js.
+Trabajo en TI desde 2021 y en desarrollo de software desde 2024. Actualmente soy desarrollador en Assensus Tech (Grupo Assensus).
+Disponible para trabajo remoto por contrato en cualquier zona horaria.
+
+### Por qué hay pocos repositorios públicos
+
+La mayor parte de lo que construí se convirtió en productos vendidos o funciona dentro de empresas clientes, por eso el código es privado.
+Los sistemas listados arriba están en línea y se pueden visitar. Aquí estoy publicando proyectos de demostración públicos (front-end, API y SaaS).
+
+### Proyectos públicos de demostración
+
+- [Panel de métricas SaaS](https://github.com/SAMUKANINJA/saas-metrics-dashboard) ([demo en línea](https://samukaninja.github.io/saas-metrics-dashboard/)): MRR, churn, retención de ingresos, cohortes y tabla de clientes. Next.js, TypeScript, Tailwind CSS, Recharts.
+
+### Herramientas que uso
+
+TypeScript, React, Next.js, Node.js, NestJS, Python, PostgreSQL, Prisma, Redis, BullMQ, Docker,
+AWS, Google Cloud, Vercel, LLMs con tool calling y servidores MCP.
+
+### Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/samuel-vieira-600121214)
+- Idiomas: portugués (nativo), español (avanzado), inglés (básico, mejor en lectura y escritura)
